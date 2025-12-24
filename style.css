@@ -49,7 +49,18 @@ nav ul li a:hover {
     color: #2dd4bf;
 }
 
-/* Hero Section */
+@media screen and (max-width: 768px) {
+    nav {
+        display: flex;
+        text-align: center;
+        justify-content: center;
+    }
+
+    nav ul {
+        display: none;
+    }
+}
+
 .hero {
     height: 100vh;
     width: 100%;
